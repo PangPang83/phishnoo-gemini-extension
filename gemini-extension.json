@@ -1,0 +1,11 @@
+{
+  "name": "phishnoo-sandbox",
+  "version": "0.1.0",
+  "description": "Read synthetic Human Firewall Score and Deep Reporting data from the Phishnoo Sandbox, a fictional demo company.",
+  "mcpServers": {
+    "phishnoo-sandbox": {
+      "httpUrl": "https://api.phishnoo.nl/mcp/chatgpt"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
